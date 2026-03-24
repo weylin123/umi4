@@ -1,16 +1,23 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import yayJpg from '../assets/yay.jpg';
 
 export default function HomePage() {
+  const [data, setData] = useState('2');
+   useEffect(() => {
+    console.log('2');
+   
+  }, [data]);
   useEffect(() => {
-    console.log('Hello umi!');
+    console.log('1');
+    handleClick('-----------------');
   }, []);
-  const handleClick = () => {
-    console.log('Click me!');
+   
+  const handleClick = (data) => {
+    console.log(data);
   };
   return (
     <div>
-      <h2>Yay! Welcome to umi!</h2>
+      <h2 onClick={() => setData('3')}>Yay! Welcome to umi!</h2>
       <p>
         <img src={yayJpg} width="388" />
       </p>
