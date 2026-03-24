@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "author": "weylin <1304273963@qq.com>",
+  "scripts": {
+    "dev": "umi dev",
+    "build": "umi build",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.log('No tests configured')\"",
+    "postinstall": "umi setup",
+    "setup": "umi setup",
+    "start": "pnpm dev"
+  },
+  "dependencies": {
+    "umi": "^4.6.35"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.33",
+    "@types/react-dom": "^18.0.11",
+    "typescript": "^5.0.3"
+  }
+}
